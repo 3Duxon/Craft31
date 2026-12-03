@@ -117,7 +117,7 @@
     el.innerHTML = [
       '<div class="title-screen">',
       '<pre class="tomb" aria-hidden="true">' + TOMB + '</pre>',
-      '<h2 class="glitch" data-text="GHOST//TERM">GHOST<span class="slash">//</span>TERM</h2>',
+      '<h2 class="glitch" data-text="GHOST-TERM">GHOST<span class="slash">-</span>TERM</h2>',
       '<p class="pitch">the terminal dungeon crawler, exhumed</p>',
       '<p class="start">press any key — or tap — for a random crypt</p>',
       '<form class="seed-form" id="seedForm">',

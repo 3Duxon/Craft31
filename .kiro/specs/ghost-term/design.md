@@ -1,4 +1,4 @@
-# Design — GHOST//TERM
+# Design — GHOST-TERM
 
 ## Shape of the thing
 

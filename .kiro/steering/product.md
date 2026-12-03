@@ -2,9 +2,9 @@
 inclusion: always
 ---
 
-# Product — GHOST//TERM
+# Product — GHOST-TERM
 
-GHOST//TERM is a browser resurrection of the ASCII dungeon crawler: the
+GHOST-TERM is a browser resurrection of the ASCII dungeon crawler: the
 turn-based, glyph-driven, permadeath game that lived in terminals between the
 late 1970s and the mid 1990s. It is not a museum piece and not a modern
 roguelike with a coat of paint. It is the old game, exhumed, with the parts
@@ -15,7 +15,7 @@ that aged badly replaced and the parts that made it great left alone.
 Kiroween 2026, category **Resurrection**. The brief is to bring a dead
 technology back to life with today's tools. The ASCII dungeon crawler is dead
 in the same way the telegraph is dead: the ideas survived, the interface did
-not. GHOST//TERM keeps the interface — a grid of characters, one keypress per
+not. GHOST-TERM keeps the interface — a grid of characters, one keypress per
 turn, a terminal that remembers — and gives it procedural floors, fog of war,
 a synthesised soundscape and a haunted CRT presentation that runs in any
 browser with no build step.

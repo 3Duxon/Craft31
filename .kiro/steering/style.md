@@ -2,7 +2,7 @@
 inclusion: always
 ---
 
-# Style — GHOST//TERM
+# Style — GHOST-TERM
 
 ## Palette
 
@@ -16,7 +16,7 @@ Phosphor green on near-black, with three accent colours used sparingly:
 | wall         | `#3f9c63` | `#` glyphs                           |
 | floor        | `#6fd79b` | `.` glyphs                           |
 | soul         | `#ffd166` | soul shards, score                   |
-| blood        | `#ff7b8d` | damage, death, the `//` in the name  |
+| blood        | `#ff7b8d` | damage, death, the `-` in the name   |
 | stairs       | `#b98bff` | `>` glyphs                           |
 
 Monsters: rat `#c98f6b`, ghoul `#ff5d73`, wraith `#9ad7ff`,
@@ -50,7 +50,7 @@ monospace font:
 - Short declarative sentences. No exclamation marks. No emoji in-game.
 - Second person, present tense: "You prise a soul shard from the dust."
 - Damage and death are stated plainly, without gore.
-- The title is always written `GHOST//TERM` with two slashes.
+- The title is always written `GHOST-TERM` with a hyphen.
 
 ## Accessibility
 

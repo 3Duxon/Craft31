@@ -6,12 +6,12 @@
   "when": {
     "type": "fileEdited",
     "patterns": [
-      "js/**/*.js",
-      "tests/**/*.js"
+      "GHOST-TERM/js/**/*.js",
+      "GHOST-TERM/tests/**/*.js"
     ]
   },
   "then": {
     "type": "runCommand",
-    "command": "node --test tests/"
+    "command": "node --test GHOST-TERM/tests/"
   }
 }

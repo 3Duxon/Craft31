@@ -1,4 +1,4 @@
-# Requirements — GHOST//TERM
+# Requirements — GHOST-TERM
 
 Numbered for traceability. Every requirement maps to at least one test or a
 manual check in `tasks.md`.

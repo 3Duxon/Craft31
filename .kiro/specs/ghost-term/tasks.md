@@ -1,4 +1,4 @@
-# Tasks — GHOST//TERM
+# Tasks — GHOST-TERM
 
 Implemented tasks are checked. Open tasks are the honest backlog for anyone
 continuing the resurrection.

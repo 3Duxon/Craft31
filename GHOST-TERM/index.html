@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>GHOST-TERM — a dungeon crawler resurrected from 1980</title>
+<meta name="description" content="GHOST-TERM revives the 1980s ASCII dungeon crawler as a zero-dependency browser game: procedural crypts, fog of war, permadeath and a haunted CRT terminal." />
+<meta name="theme-color" content="#040706" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23040706'/%3E%3Ctext x='32' y='45' font-family='monospace' font-size='40' fill='%237dffa8' text-anchor='middle'%3E@%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="fx" aria-hidden="true"></div>
+  <div class="flicker" aria-hidden="true"></div>
+
+  <div id="app" class="crt">
+    <header class="top">
+      <div class="brand">GHOST<span class="slash">-</span>TERM</div>
+      <div class="tag">a dungeon crawler resurrected from 1980</div>
+    </header>
+
+    <main id="screen" class="screen" tabindex="0" aria-label="Game terminal"></main>
+
+    <footer class="bottom">
+      <div class="keys">
+        <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / arrows</span>
+        <span>bump to attack</span>
+        <span><kbd>R</kbd> restart</span>
+        <span><kbd>M</kbd> sound</span>
+      </div>
+      <button id="muteBtn" class="mute" type="button" aria-pressed="false">sound: on</button>
+    </footer>
+
+    <div class="dpad" aria-label="Touch controls">
+      <button class="dpad-btn up"    type="button" data-dx="0"  data-dy="-1" aria-label="Move up">▲</button>
+      <button class="dpad-btn left"  type="button" data-dx="-1" data-dy="0"  aria-label="Move left">◀</button>
+      <button class="dpad-btn down"  type="button" data-dx="0"  data-dy="1"  aria-label="Move down">▼</button>
+      <button class="dpad-btn right" type="button" data-dx="1"  data-dy="0"  aria-label="Move right">▶</button>
+    </div>
+  </div>
+
+  <script src="js/rng.js"></script>
+  <script src="js/dungeon.js"></script>
+  <script src="js/entities.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

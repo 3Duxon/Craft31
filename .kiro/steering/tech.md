@@ -2,7 +2,7 @@
 inclusion: always
 ---
 
-# Tech — GHOST//TERM
+# Tech — GHOST-TERM
 
 ## Hard constraints
 
@@ -56,7 +56,7 @@ the injected `onUpdate` callback.
 
 ## Testing
 
-`node --test tests/` with the built-in `node:test` runner. No dependencies.
+`node --test GHOST-TERM/tests/` with the built-in `node:test` runner. No dependencies.
 
 Tests are property-style: the same invariant is checked across hundreds of
 seeds rather than against one hand-written fixture. Current invariants:
