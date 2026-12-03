@@ -14,6 +14,8 @@ no dependencies, no network. Open the file and play.
 
 ## Play
 
+**Play online:** [https://3Duxon.github.io/Craft31/](https://3Duxon.github.io/Craft31/)
+
 ```bash
 # either open the file directly…
 start index.html        # Windows
