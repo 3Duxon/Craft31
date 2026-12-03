@@ -1,0 +1,14 @@
+# Dependencies (none are needed at runtime, but keep the folder clean)
+node_modules/
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and local scratch files
+*.log
+hackathon-kit/
+
+# NEVER ignore .kiro — the Kiroween submission rules require the
+# .kiro directory (specs, steering, hooks) to be committed.

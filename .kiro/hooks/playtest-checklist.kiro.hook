@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "name": "Pre-submission playtest",
+  "description": "A manual trigger that runs through the playtest checklist before a release or a hackathon submission.",
+  "version": "1",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Run this playtest checklist against the build and report pass/fail for each item, with the exact file and line for anything that fails:\n1. index.html opens from file:// with no console errors.\n2. The title screen starts a run on Enter, on any key, and on tap.\n3. WASD and arrow keys both move; R restarts; M toggles sound.\n4. Walls block movement and do not spend a turn.\n5. Bumping a monster damages it and the monster retaliates.\n6. Soul shards increase the soul counter; grave salve heals without exceeding max HP.\n7. Stepping on the stairs advances the depth and heals three HP.\n8. Death shows cause, depth, souls, kills, turns and score, and R restarts.\n9. The touch d-pad appears on a coarse pointer and moves the player.\n10. With prefers-reduced-motion enabled there is no flicker or glitch animation.\n11. node --test tests/ passes with zero failures.\nDo not change code as part of this run; only report."
+  }
+}

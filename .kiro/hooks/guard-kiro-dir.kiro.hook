@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "Never ignore .kiro",
+  "description": "Kiroween rules require the .kiro directory to be committed. If .gitignore is edited, check that it does not exclude .kiro and tell the agent to fix it.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      ".gitignore"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Open .gitignore. If it ignores .kiro or any of its subfolders, remove those lines. Then confirm that .kiro/specs, .kiro/steering and .kiro/hooks are all still tracked by git. Never add .kiro to .gitignore: the Kiroween submission rules require it in the repository."
+  }
+}
