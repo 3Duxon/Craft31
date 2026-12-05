@@ -10,9 +10,9 @@ exhumed for the browser. Same soul, new crypt: procedurally generated floors,
 fog of war, a synthesised soundscape and a haunted CRT interface. No build step,
 no dependencies, no network. Open the file and play.
 
-![GHOST-TERM title screen](docs/screenshot-title.png)
+![GHOST-TERM title screen](res/screenshot-title.png)
 
-![GHOST-TERM gameplay](docs/screenshot-play.png)
+![GHOST-TERM gameplay](res/screenshot-play.png)
 
 ## Play
 
@@ -93,7 +93,7 @@ js/main.js              input wiring
 tests/                  node:test property and smoke tests
 ../index.html           the Craft31 cartridge menu
 ../menu/                launcher catalog, styles and input
-docs/                   screenshots
+res/                    screenshots
 ```
 
 ## Tests
