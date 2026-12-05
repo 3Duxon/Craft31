@@ -29,10 +29,17 @@ const muteBtn = {
   textContent: '',
 };
 
+let menuClicks = 0;
+let blurs = 0;
+const menuBtn = {
+  click() { menuClicks += 1; },
+};
+
 globalThis.document = {
   getElementById(id) {
     if (id === 'screen') return screenEl;
     if (id === 'muteBtn') return muteBtn;
+    if (id === 'menuBtn') return menuBtn;
     return null;
   },
   querySelectorAll() { return []; },
@@ -61,6 +68,8 @@ require('../js/main.js');
 
 function reset() {
   starts.length = 0;
+  menuClicks = 0;
+  blurs = 0;
   state = { screen: 'title' };
 }
 
@@ -92,7 +101,7 @@ function keyTarget(inSeedForm) {
     closest(selector) {
       return inSeedForm && selector === '#seedForm' ? {} : null;
     },
-    blur() {},
+    blur() { blurs += 1; },
   };
 }
 
@@ -146,4 +155,49 @@ test('any other title key still starts a random run', () => {
     preventDefault() {},
   });
   assert.deepStrictEqual(starts, ['random']);
+});
+
+test('Escape on the title screen returns to the menu', () => {
+  reset();
+  emit('window', 'keydown', {
+    key: 'Escape',
+    target: keyTarget(false),
+    preventDefault() {},
+  });
+  assert.strictEqual(menuClicks, 1);
+  assert.deepStrictEqual(starts, []);
+});
+
+test('Escape during play returns to the menu', () => {
+  reset();
+  state = { screen: 'play', seed: 1 };
+  emit('window', 'keydown', {
+    key: 'Escape',
+    target: keyTarget(false),
+    preventDefault() {},
+  });
+  assert.strictEqual(menuClicks, 1);
+});
+
+test('Escape while dead returns to the menu', () => {
+  reset();
+  state = { screen: 'dead' };
+  emit('window', 'keydown', {
+    key: 'Escape',
+    target: keyTarget(false),
+    preventDefault() {},
+  });
+  assert.strictEqual(menuClicks, 1);
+});
+
+test('Escape in the seed field only blurs it', () => {
+  reset();
+  emit('window', 'keydown', {
+    key: 'Escape',
+    target: keyTarget(true),
+    preventDefault() {},
+  });
+  assert.strictEqual(blurs, 1);
+  assert.strictEqual(menuClicks, 0);
+  assert.deepStrictEqual(starts, []);
 });

@@ -2,6 +2,8 @@
 
 > **a dungeon crawler resurrected from 1980**
 
+> **Cartridge 01 of [Craft31](../)** — a forward-looking showcase.
+
 GHOST-TERM is the ASCII dungeon crawler — the turn-based, glyph-driven,
 permadeath game that lived in terminals from the late 1970s to the mid 1990s —
 exhumed for the browser. Same soul, new crypt: procedurally generated floors,
@@ -26,6 +28,8 @@ npx serve .
 ```
 
 The game is a static page. It runs from `file://`, offline, with no install.
+If you copy only this folder, the `menu` link points to a parent that does not
+exist; the game itself still runs.
 
 ## Controls
 
@@ -35,6 +39,7 @@ The game is a static page. It runs from `file://`, offline, with no install.
 | arrow keys         | move                            |
 | `R`                | restart the run                 |
 | `M`                | mute / unmute                   |
+| `Esc`              | leave the run and return to the menu |
 | seed field         | optional replay; submit to start |
 | tap / click        | start; touch d-pad on mobile    |
 
@@ -86,32 +91,10 @@ js/ui.js                DOM renderer
 js/game.js              state and turn loop (no DOM)
 js/main.js              input wiring
 tests/                  node:test property and smoke tests
-../.kiro/               repository-level spec, steering and hooks
+../index.html           the Craft31 cartridge menu
+../menu/                launcher catalog, styles and input
 docs/                   screenshots
 ```
-
-## Built with Kiro
-
-The initial prototype was assembled in another editor. Kiro was then used to
-audit the implementation against the spec, repair accessibility and test gaps,
-and add seeded runs. The repository is organised as a Kiro project, not just a
-folder of code.
-
-- **Spec-driven development** — `.kiro/specs/ghost-term/` holds
-  `requirements.md` (EARS-style, R1–R11), `design.md` (architecture and
-  trade-offs) and `tasks.md` (implemented work plus an honest backlog). Work is
-  driven from the requirements rather than from vibes.
-- **Steering** — `.kiro/steering/product.md`, `tech.md` and `style.md` pin down
-  the audience, the zero-dependency/file:// constraints, the palette, the
-  glyphs and the copy voice, so generated code stays in the same world.
-- **Agent hooks** — `.kiro/hooks/` contains four hooks:
-  - `test-on-save` runs `node --test GHOST-TERM/tests/` whenever a game or test file changes.
-  - `guard-kiro-dir` checks that `.gitignore` never excludes `.kiro`.
-  - `spec-audit` (manual) maps every requirement to its implementation and proof.
-  - `playtest-checklist` (manual) runs the pre-submission checks.
-
-The repository-level `.kiro` directory is intentionally committed: the hackathon rules require
-it, and it is the record of how the project was built.
 
 ## Tests
 
@@ -119,18 +102,19 @@ it, and it is the record of how the project was built.
 node --test tests/
 ```
 
-Twenty-five tests, no dependencies. Generation properties run across 200
+Twenty-nine tests, no dependencies. Generation properties run across 200
 seeds; FOV checks run across 60. The turn-loop suite random-walks 30 seeded
 runs and asserts the player never ends up in a wall, out of bounds, or above
 maximum health. Renderer smoke tests cover the title, play and death screens.
-Input tests keep the optional seed field from triggering the any-key start.
+Input tests keep the optional seed field from triggering the any-key start,
+and check that `Esc` leaves a run but only blurs the seed field first.
 
 ## Why this exists
 
-Built for **Kiroween 2026**, category **Resurrection**: bring a dead technology
-back to life with today's tools. The ASCII dungeon crawler is dead the way the
-telegraph is dead — the ideas survived, the interface did not. This is that
-interface, running again.
+The ASCII dungeon crawler is dead the way the telegraph is dead — the ideas
+survived, the interface did not. This is that interface, running again, as the
+first cartridge in the Craft31 showcase. See the [Craft31 roadmap](../README.md#roadmap)
+for what comes next.
 
 ## License
 

@@ -12,6 +12,7 @@
 
   const screenEl = document.getElementById('screen');
   const muteBtn = document.getElementById('muteBtn');
+  const menuBtn = document.getElementById('menuBtn');
 
   const KEYS = {
     ArrowUp: [0, -1], ArrowDown: [0, 1], ArrowLeft: [-1, 0], ArrowRight: [1, 0],
@@ -94,6 +95,16 @@
         screenEl.focus();
       }
       return;
+    }
+
+    // Leaving the run is the same as pulling the cartridge: no confirmation,
+    // because death is permanent anyway.
+    if (key === 'Escape') {
+      if (S.screen === 'title' || S.screen === 'play' || S.screen === 'dead') {
+        event.preventDefault();
+        if (menuBtn) menuBtn.click();
+        return;
+      }
     }
 
     if (key === 'm' || key === 'M') {

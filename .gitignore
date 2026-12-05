@@ -8,7 +8,5 @@ desktop.ini
 
 # Logs and local scratch files
 *.log
-hackathon-kit/
 
-# NEVER ignore .kiro — the Kiroween submission rules require the
-# .kiro directory (specs, steering, hooks) to be committed.
+sessions/

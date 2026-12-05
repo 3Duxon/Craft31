@@ -2,19 +2,51 @@
 <html lang="en">
 <head>
 <meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Craft31 — GHOST-TERM</title>
-<meta http-equiv="refresh" content="0; url=GHOST-TERM/" />
-<link rel="canonical" href="GHOST-TERM/" />
-<style>
-  html { background: #040706; color: #b9ffd2; font-family: monospace; }
-  body { min-height: 100vh; margin: 0; display: grid; place-items: center; }
-  a { color: #b98bff; }
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Craft31 — multicart</title>
+<meta name="description" content="Craft31 is a forward-looking showcase of small browser experiments. Cartridge 01: GHOST-TERM." />
+<meta name="theme-color" content="#040706" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23040706'/%3E%3Ctext x='32' y='45' font-family='monospace' font-size='30' fill='%237dffa8' text-anchor='middle'%3E31%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="menu/menu.css" />
 </head>
 <body>
-  <main>
-    <p>Opening <a href="GHOST-TERM/">GHOST-TERM</a>.</p>
-  </main>
+  <div class="fx" aria-hidden="true"></div>
+  <div class="flicker" aria-hidden="true"></div>
+
+  <div class="crt">
+    <header class="top">
+      <div class="brand">CRAFT31</div>
+      <div class="tag">MULTICART · 31-IN-1</div>
+    </header>
+
+    <main class="screen">
+      <div class="screen-head">
+        <h1 class="screen-title">SELECT CARTRIDGE</h1>
+        <p class="screen-sub">a forward-looking showcase</p>
+      </div>
+
+      <nav aria-label="Cartridges">
+        <ul id="cartList" class="cart-list"></ul>
+      </nav>
+
+      <p id="status" class="status" role="status" aria-live="polite">01 CARTRIDGE READY</p>
+
+      <p class="roadmap">2027 Q1 — a mysterious game. 2027 Q2 — its engine, open source.</p>
+
+      <noscript>
+        <p class="noscript"><a href="GHOST-TERM/index.html">Open GHOST-TERM</a></p>
+      </noscript>
+    </main>
+
+    <footer class="bottom">
+      <div class="keys">
+        <span><kbd>↑</kbd><kbd>↓</kbd> / <kbd>W</kbd><kbd>S</kbd> · <kbd>ENTER</kbd></span>
+      </div>
+      <div class="slots">01 / 31 SLOTS LOADED</div>
+    </footer>
+  </div>
+
+  <script src="menu/catalog.js"></script>
+  <script src="menu/menu.js"></script>
 </body>
 </html>
