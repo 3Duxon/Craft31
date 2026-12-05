@@ -19,7 +19,7 @@ where the ideas are tested in public first.
 
 | Slot | Project | Status | Play |
 | ---- | ------- | ------ | ---- |
-| 00 | [MULTICART](index.html) | cartridge directory | [open](index.html) |
+| 00 | [MULTICART](index.html) | cartridge directory | [open](https://3Duxon.github.io/Craft31/) |
 | 01 | [GHOST-TERM](GHOST-TERM/) | playable | [play online](https://3Duxon.github.io/Craft31/GHOST-TERM/) |
 | 02 | `??????????` | 2027 Q1 | — |
 | 03 | the in-house engine | 2027 Q2 · open source | — |
